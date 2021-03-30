@@ -9,6 +9,6 @@ These travel normally in water, allowing you to use a ranged weapon in water. Cr
 ### Ender Arrows
 These can hit endermen. Craft them like normal arrows, but with an ender pearl to the left or right of the flint.
 ### Astral arrows
-These powerful end-game arrows summon a comet on enemy hits. The power of the comet scales with the damage of the arrow. The comet damages entities around it, but is most effective on the entity it hit. An entire stack is crafter with a nether star, an end rod and a phantom membrane.
+These powerful end-game arrows summon a comet from above on enemy hits. The power of the comet scales with the damage of the arrow. The comet damages entities around it, but is most effective on the entity it hit. An entire stack is crafted with a nether star, an end rod and a phantom membrane.
 ### Amethyst arrows
 WIP now, but will be added when 1.17 is out. These arrows will shatter on impact into sharp shards.
